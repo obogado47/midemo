@@ -1,4 +1,4 @@
-# Genio47 - ABM Productos
+#ABM Productos
 
 Demo lista para GitHub y Hostinger: Node.js + TypeScript + Express + MySQL.
 
